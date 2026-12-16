@@ -57,6 +57,11 @@
       "allowedVersions": "/^10\\./"
     },
     {
+      "description": "Keep Microsoft.CodeAnalysis.CSharp on 5.12.x to match the .NET SDK compiler used by analyzer builds (CS9057)",
+      "matchPackageNames": ["Microsoft.CodeAnalysis.CSharp"],
+      "allowedVersions": "/^5\\.12\\./"
+    },
+    {
       "description": "Keep first-party Aspire versions on the manually validated baseline",
       "matchPackageNames": ["/^Aspire(?:\\.|$)/i"],
       "enabled": false
